@@ -134,11 +134,6 @@ export default function TutorialScreen() {
 
       {/* Tap hint */}
       <Text style={styles.tapHint}>Tap anywhere to continue</Text>
-
-      {/* Decorative dots */}
-      <View style={[styles.dot, { bottom: "22%", left: "12%", opacity: 0.3 }]} />
-      <View style={[styles.dot, { bottom: "18%", left: "38%", opacity: 0.25 }]} />
-      <View style={[styles.dot, { bottom: "14%", right: "20%", opacity: 0.2 }]} />
     </TouchableOpacity>
   );
 }
@@ -192,15 +187,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: 22, paddingVertical: 14,
     shadowColor: "#000", shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.15, shadowRadius: 8, elevation: 6,
-    transform: [{ translateY: -28 }],
+    transform: [{ translateY: -28 }, { rotate: "90deg" }],
   },
   continueTxt: { color: "#FF4E8E", fontSize: 15, fontWeight: "900" },
   tapHint: {
     position: "absolute", bottom: 36,
     color: "rgba(255,255,255,0.5)", fontSize: 13, fontWeight: "600",
-  },
-  dot: {
-    position: "absolute", width: 32, height: 32, borderRadius: 16,
-    backgroundColor: "rgba(255,255,255,0.5)",
-  },
+  }
 });

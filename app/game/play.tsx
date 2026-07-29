@@ -273,9 +273,9 @@ export default function GamePlayScreen() {
         )}
 
         {/* Decorative dots */}
-        <View style={[styles.dot, { bottom: "22%", left: "25%", opacity: 0.25 }]} />
+        {/* <View style={[styles.dot, { bottom: "22%", left: "25%", opacity: 0.25 }]} />
         <View style={[styles.dot, { bottom: "18%", right: "22%", opacity: 0.2 }]} />
-        <View style={[styles.dot, { bottom: "14%", left: "48%", opacity: 0.18 }]} />
+        <View style={[styles.dot, { bottom: "14%", left: "48%", opacity: 0.18 }]} /> */}
 
         {/* Main Word */}
         <View style={styles.wordContainer}>
@@ -285,7 +285,7 @@ export default function GamePlayScreen() {
         </View>
 
         {/* Manual tilt buttons (for testing / accessibility) */}
-        <View style={styles.manualBtns}>
+        {/* <View style={styles.manualBtns}>
           <TouchableOpacity
             style={[styles.manualBtn, { backgroundColor: "rgba(255,255,255,0.12)" }]}
             onPress={handlePass}
@@ -298,7 +298,7 @@ export default function GamePlayScreen() {
           >
             <Text style={styles.manualBtnTxt}>↓ Correct</Text>
           </TouchableOpacity>
-        </View>
+        </View> */}
       </Animated.View>
 
       {/* Leave Game Modal */}
@@ -366,12 +366,12 @@ const styles = StyleSheet.create({
   },
   gameContainer: { flex: 1, alignItems: "center", justifyContent: "center" },
   timerDisplay: {
-    position: "absolute", right: 22, top: "38%",
+    position: "absolute", right: 22, top: "47%",
     fontSize: 56, fontWeight: "900", color: "#FFD700",
     transform: [{ rotate: "90deg" }],
   },
   scoreDisplay: {
-    position: "absolute", left: 14, top: "38%",
+    position: "absolute", left: 14, top: "49%",
     fontSize: 18, fontWeight: "800", color: "#00FFCC",
     transform: [{ rotate: "90deg" }], width: 130, textAlign: "center",
   },
